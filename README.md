@@ -10,7 +10,7 @@
 **A modern, ultra-lightweight Single Page Application (SPA) for streaming Morocco's leading radio stations.**
 Features an animated audio visualizer, station categorization, favorites memory, and a responsive right-to-left Arabic interface.
 
-[Stations](#-available-stations) • [Features](#-key-features) • [Tech Stack](#-technology-stack) • [Live Demo](#-quick-run)
+[Stations](#-available-stations) • [Features](#-key-features) • [Tech Stack](#-technology-stack) • [Quick Run](#-quick-run)
 
 </div>
 
